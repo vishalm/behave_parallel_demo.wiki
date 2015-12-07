@@ -4,7 +4,7 @@ Welcome to the behave_parallel_demo wiki!
 
 ### Steps: 
 1. Clone this repo 
-1. Goto to root of the project 
+1. Goto to root of the project
 1. Create a virtual evn 
 
 * `virtualenv .env `
